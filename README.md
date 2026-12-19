@@ -1,5 +1,7 @@
 # Confetti Cursor
 
+![Confetti Cursor](demo.gif)
+
 White arrow cursor for Windows 10/11 with 8 bright dots that burst out on every left click.
 
 ## Install
